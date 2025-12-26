@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIClients", "APIClients.csproj", "{D0E9A65D-3848-B363-DE53-A3146817590B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0E9A65D-3848-B363-DE53-A3146817590B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0E9A65D-3848-B363-DE53-A3146817590B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0E9A65D-3848-B363-DE53-A3146817590B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0E9A65D-3848-B363-DE53-A3146817590B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8B2466B0-30BA-4359-85FE-A322D7E8DA2F}
+	EndGlobalSection
+EndGlobal
